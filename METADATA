@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/bumptech/glide"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/bumptech/glide.git"
+    version: "a311d4835cdede5757e203d52a1bb5e707cfd989"
+    closest_version: "v3.4.0"
   }
-  version: "v3.4"
   license_type: NOTICE
   last_upgrade_date {
     year: 2014
